@@ -22,13 +22,18 @@ def main():
       score = score_password(password)
       print("Score:", score, "/ 5", strength_label(score))
       print("Entropy: ", estimate_entropy(password),"bits")
+      
       leaks = check_breach(password)
       if leaks is None: 
          print("Could not check for leaks. Check your internet and try again.")
       elif leaks == 0:
-         print("password was not found in any leaks")
+            print("Password was not found in any leaks")
+      else:
+            print("Password was leaked", leaks, "times")
+
+    password_tips(password)
+      
      
-      password_tips(password)
       
 main()
 
