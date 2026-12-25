@@ -8,6 +8,7 @@ A Python program that tells you how strong a password is and whether it has show
 - Estimates entropy, which is how hard a password is to guess
 - Checks for leaks using Have I Been Pwned, without sending your password
 - Hides what you type
+- Has a strong password generator in `generator.py` (not part of the main program yet)
 
 ## How to run it
 You need Python 3. Download the project, open a terminal in its folder, and run:
@@ -17,6 +18,23 @@ python main.py
 ```
 
 Type `quit` to stop.
+
+Here is what it shows for the password `hello`:
+
+```
+Length: False
+Uppercase: False
+Lowercase: True
+Has digits: False
+Has symbols: False
+Score: 1 / 5 Weak Password
+Entropy: 24 bits
+Password was leaked 1189327 times
+Make it at least 8 characters
+Use an uppercase letter
+Use a digit
+Use a symbol
+```
 
 To run the tests:
 
