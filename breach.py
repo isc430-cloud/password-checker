@@ -4,9 +4,8 @@ import urllib.request
 def hash_password(password):
     password = password.encode()
     store = hashlib.sha1(password).hexdigest()
-    store  = store.upper()
-    return store  
-
+    store = store.upper()
+    return store
 
 def check_breach(password):
     full_hash = hash_password(password)
@@ -23,9 +22,3 @@ def check_breach(password):
         if name == suffix:
             return number
     return 0
-
-# print (check_breach("password"))
-# print(check_breach("cat"))
-# print(check_breach("make up something long and random here"))
-
-
